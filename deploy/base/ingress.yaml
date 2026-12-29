@@ -1,0 +1,20 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: e2e-1798508289
+  labels:
+    app.kubernetes.io/name: e2e-1798508289
+spec:
+  ingressClassName: traefik
+  rules:
+    # Placeholder: the platform replaces it with <name>.<domain of the cluster>.
+    - host: e2e-1798508289.example.invalid
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: e2e-1798508289
+                port:
+                  name: http

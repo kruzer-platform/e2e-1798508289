@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: e2e-1798508289
+  description: "End-to-end test service (make verify-e2e)"
+  annotations:
+    github.com/project-slug: kruzer-platform/e2e-1798508289
+    backstage.io/techdocs-ref: dir:.
+    # Where it runs: Argo CD app, Kubernetes namespace and pods (platform conventions).
+    argocd/app-name: e2e-1798508289
+    backstage.io/kubernetes-namespace: e2e-1798508289
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/name=e2e-1798508289
+  tags:
+    - go
+    - http
+    - mcp
+spec:
+  type: service
+  lifecycle: experimental
+  owner: "group:platform"
+  system: kruzer

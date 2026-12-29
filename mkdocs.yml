@@ -1,0 +1,6 @@
+site_name: e2e-1798508289
+site_description: "End-to-end test service (make verify-e2e)"
+nav:
+  - Overview: index.md
+plugins:
+  - techdocs-core
